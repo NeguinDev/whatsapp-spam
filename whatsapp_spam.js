@@ -13,13 +13,13 @@ async function sendMessage(message) {
 	await document.execCommand('insertText', false, message);
     
 	setTimeout(() => {
-		const iconSend = main.querySelector('[data-testid="send"]') || main.querySelector('[data-icon="send"]');
+		const iconSend = main.querySelector('[data-testid="send"]') || main.querySelector('[data-icon="wds-ic-send-filled"]');
 		iconSend.click();
 	}, 100);
 }
 
-const message = prompt('Insira a mensagem:');
-const count = prompt('Insira a quantidade de mensagens:');
-const interval = prompt('Insira o intervalo entre as mensagens:');
+const message = prompt('Enter your message')
+const count = prompt('Enter your count')
+const interval = prompt('Enter your intervals')
 
 start(message, count, interval);
