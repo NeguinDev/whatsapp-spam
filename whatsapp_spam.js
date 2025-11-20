@@ -18,8 +18,8 @@ async function sendMessage(message) {
 	}, 100);
 }
 
-const message = 'Hello'
-const count = 10
-const interval = 1000
+const message = prompt('Enter your message')
+const count = prompt('Enter your count')
+const interval = prompt('Enter your intervals')
 
 start(message, count, interval);
